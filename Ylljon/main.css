@@ -1,0 +1,21 @@
+body {
+background-color: #eee8d5;
+}
+
+h1 {
+	color:#268bd2;
+}
+
+a {
+	color:#dc322f;
+	text-decoration: none;
+}
+
+a:hover {
+	color: #6c71c4;
+}
+
+ul {
+	list-style-type: ;
+}
+
