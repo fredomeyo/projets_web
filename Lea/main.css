@@ -1,0 +1,28 @@
+@import
+url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
+body {
+	font-family: 'Bitcount Single', monospace;
+background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaqOk1Xx6UiqCGDMQ6i0bpDMV6G-RxgGQ_fZN1xvnv8g&s=10');
+background-size: cover;
+color: #9B054F;
+}
+p {
+font-size: 30px;
+}
+h1 {
+text-align: center;
+color: #9B054F;
+font-size: 70px;
+}
+html{
+color: #9B054F
+font-size: 30px;
+margin: 40px;
+}
+a {
+color: #9B054F;
+font-size: 30px;
+text-decoration: none;
+	font-size : 30px;
+	margin: 20px;
+
